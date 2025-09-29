@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/server.dir/app/server1.cpp.o  -o bin/server -lpthread -lrt 

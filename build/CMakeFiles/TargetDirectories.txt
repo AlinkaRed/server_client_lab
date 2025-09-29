@@ -1,0 +1,4 @@
+/home/osboxes/sk_lab/build/CMakeFiles/edit_cache.dir
+/home/osboxes/sk_lab/build/CMakeFiles/rebuild_cache.dir
+/home/osboxes/sk_lab/build/CMakeFiles/server.dir
+/home/osboxes/sk_lab/build/CMakeFiles/client.dir

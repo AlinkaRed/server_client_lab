@@ -1,0 +1,22 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/osboxes/sk_lab/app/client1.cpp
+iostream
+-
+sys/mman.h
+-
+fcntl.h
+-
+unistd.h
+-
+cstring
+-
+semaphore.h
+-
+
